@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How many Letter pages for a 24 × 36 poster? 13 with margins, 12 borderless</title>
+<main>
+<h1>How many Letter sheets for a 24 × 36 inch poster?</h1>
+<p>With ½ inch overlap, use <strong>13 sheets</strong> of 8½ × 11 inch paper if your printer needs ¼ inch margins. Use <strong>12 sheets</strong> if it prints to every edge at actual size. The 13-sheet plan mixes portrait and landscape pages.</p>
+
+<table>
+<caption>Sheet counts at 100% scale</caption>
+<thead><tr><th scope="col">Margin</th><th scope="col">Portrait</th><th scope="col">Landscape</th><th scope="col">Minimum</th></tr></thead>
+<tbody>
+<tr><th scope="row">¼ inch</th><td>4 × 4</td><td>3 × 5</td><td><a href="quarter-inch.csv">13 cuts</a></td></tr>
+<tr><th scope="row">None</th><td>3 × 4</td><td>3 × 5</td><td><a href="borderless.csv">12 cuts</a></td></tr>
+</tbody>
+</table>
+
+<h2>How to cut the 13 pages</h2>
+<p>Use inches measured from the upper left corner of the artwork. Each CSV lists the left edge, top edge, width and height of each crop. Keep the scale fixed when you print.</p>
+<ol>
+<li>Cut two portrait columns 8 inches wide, starting at 0 and 7.5. In each column start at 0, 10, 20 and 30 inches down. Use heights of 10.5, 10.5, 10.5 and 6.</li>
+<li>Start the last column 15 inches from the left. Cut five landscape pages 9 inches wide starting at 0, 7.5, 15, 22.5 and 30 inches down. Use heights of 8, 8, 8, 8 and 6.</li>
+<li>Trim the white margins, align the repeated artwork and tape. Check a known distance before printing the full set. Some borderless settings enlarge the picture.</li>
+</ol>
+
+<h2>Why 12 sheets cannot work with quarter-inch margins</h2>
+<p>Use rectangular crops and right-angle rotations. Allow a quarter inch on each side of every join. The inner rectangles must cover the poster inset a quarter inch from its outer edges.</p>
+<p>A printable 8 × 10½ rectangle leaves a 7½ × 10 inch interior after that allowance. Place a grid of 10 by 15 points evenly across the 23½ × 35½ inch inset poster, including its edges. Both spacings exceed 2½ inches.</p>
+<p>Each sheet can cover at most three points along its short side and four along its long side. Twelve sheets cover at most 144 of the 150 points. The 13-sheet plan reaches them all.</p>
+<p>With borderless printing, use three by four points instead. Both spacings exceed the long interior side of 10½ inches. Each page reaches only one point, and a three-column portrait grid attains the minimum of 12.</p>
+
+<p><a href="https://github.com/AGCobra/poster-sheet-minimum">Run the proof for other dimensions</a> · <a href="https://poster-tile-planner.vercel.app/">Use a poster tiling calculator</a></p>
+</main>
+</html>

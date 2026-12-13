@@ -1,0 +1,14 @@
+sheet,orientation,left,top,width,height
+1,portrait,0,0,8,10.5
+2,portrait,0,10,8,10.5
+3,portrait,0,20,8,10.5
+4,portrait,0,30,8,6
+5,portrait,7.5,0,8,10.5
+6,portrait,7.5,10,8,10.5
+7,portrait,7.5,20,8,10.5
+8,portrait,7.5,30,8,6
+9,landscape,15,0,9,8
+10,landscape,15,7.5,9,8
+11,landscape,15,15,9,8
+12,landscape,15,22.5,9,8
+13,landscape,15,30,9,6
